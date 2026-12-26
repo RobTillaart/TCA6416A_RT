@@ -83,7 +83,7 @@ The current version of the library does not support a reset() function yet.
 - https://github.com/RobTillaart/PCF8575 - 16 bits I2C IO expander
 
 datasheet
-- https://www.ti.com/lit/ds/symlink/TCA6416A.pdf
+- https://www.ti.com/lit/ds/symlink/tca6416a.pdf
 
 
 ### Tested
